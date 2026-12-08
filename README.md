@@ -55,7 +55,7 @@ All result tables are in [`results/`](results/).
 
 1. Install R (version 4.0 or later) and the packages:
    ```r
-   install.packages(c("urca", "tseries", "vars", "strucchange"))
+   install.packages(c("urca", "tseries", "vars", "strucchange", "sandwich"))
    ```
 2. From the repository root, run:
    ```bash
