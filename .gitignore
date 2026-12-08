@@ -1,0 +1,10 @@
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+~$*
