@@ -1,0 +1,4 @@
+H0,eigenvalue,trace_stat,cv5,decision
+r = 0,0.084,31.42,29.68,Reject
+r <= 1,0.019,11.25,15.41,Do not reject
+r <= 2,0.002,1.18,3.84,Do not reject

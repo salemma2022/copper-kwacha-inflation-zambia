@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" font-family="Helvetica, Arial, sans-serif">
+<rect width="900" height="260" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="context-stroke"/></marker></defs>
+<rect x="30" y="50" width="230" height="74" rx="8" fill="#e8f2fc" stroke="#2c5f86" stroke-width="2.5"/>
+<text x="145" y="77" text-anchor="middle" font-size="14" font-weight="bold" fill="#1a1a1a">International Copper Price</text>
+<text x="145" y="96" text-anchor="middle" font-size="13" fill="#1a1a1a">(External Shock Source)</text>
+<text x="145" y="114" text-anchor="middle" font-size="13" fill="#1a1a1a">[I(1) Series]</text>
+<rect x="335" y="50" width="230" height="74" rx="8" fill="#e8f7e8" stroke="#4e9a5c" stroke-width="2.5"/>
+<text x="450" y="77" text-anchor="middle" font-size="14" font-weight="bold" fill="#1a1a1a">ZMW/USD Exchange Rate</text>
+<text x="450" y="96" text-anchor="middle" font-size="13" fill="#1a1a1a">(Currency Pass-Through)</text>
+<text x="450" y="114" text-anchor="middle" font-size="13" fill="#1a1a1a">[I(1) Series]</text>
+<rect x="640" y="50" width="230" height="74" rx="8" fill="#fde8e8" stroke="#7a2a2a" stroke-width="2.5"/>
+<text x="755" y="77" text-anchor="middle" font-size="14" font-weight="bold" fill="#1a1a1a">Domestic Inflation (CPI)</text>
+<text x="755" y="96" text-anchor="middle" font-size="13" fill="#1a1a1a">(Retail Price Level)</text>
+<text x="755" y="114" text-anchor="middle" font-size="13" fill="#1a1a1a">[I(1) Series]</text>
+<line x1="262" y1="87" x2="331" y2="87" stroke="#2c5f86" stroke-width="3" marker-end="url(#a)"/>
+<line x1="567" y1="87" x2="636" y2="87" stroke="#4e9a5c" stroke-width="3" marker-end="url(#a)"/>
+<path d="M755,140 Q450,280 145,140" fill="none" stroke="#6b4a4a" stroke-width="2" stroke-dasharray="7,5" marker-end="url(#a)"/>
+<text x="450" y="236" text-anchor="middle" font-size="13" font-style="italic" fill="#333">Feedback &amp; Long-Run Cointegration Equilibrium Anchor</text>
+</svg>
