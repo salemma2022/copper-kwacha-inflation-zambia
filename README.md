@@ -17,7 +17,7 @@ Copper makes up roughly 65–75% of Zambia's export earnings, so world copper pr
 
 It also tests whether those links got stronger during the 2008 financial crisis, the 2014–16 commodity slump and the 2020 COVID-19 shock.
 
-![Conceptual framework](figures/fig2-1_conceptual_framework.png)
+![Conceptual framework](figures/fig2-1_conceptual_framework.svg)
 
 ## Methods
 
